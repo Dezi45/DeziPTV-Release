@@ -1,5 +1,5 @@
 {
-  "versionCode": 23,
-  "versionName": "2.2c",
-  "changelog": "• Bugfix: Eingefrorenes Live-TV-Bild auf Fire TV Sticks behoben\n• Bugfix: Fehlerhafter Stream-Fallback bei Live-TV-Reconnects entfernt\n• Optimierte Live-TV-Pufferung & Watchdog für Fire TV"
+    "versionCode":  24,
+    "versionName":  "2.2d",
+    "changelog":  "• Bugfix: Hängende FTS4-Suche bei Filmen und Serien behoben (sofortige Treffer)\n• Verbesserte Suche: Findet auch Schreibweisen ohne Bindestriche/Apostrophe, Umlaute (ae/oe/ue) \u0026 ß\n• Optimiertes Relevanz-Ranking, Clear-Button (X) \u0026 Zurück-Taste zum Leeren der Suche\n• Kein Scroll-Sprung mehr beim Favorisieren in Suchergebnissen"
 }
