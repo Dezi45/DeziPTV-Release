@@ -1,5 +1,5 @@
 {
-    "versionCode":  24,
-    "versionName":  "2.2d",
-    "changelog":  "• Bugfix: Hängende FTS4-Suche bei Filmen und Serien behoben (sofortige Treffer)\n• Verbesserte Suche: Findet auch Schreibweisen ohne Bindestriche/Apostrophe, Umlaute (ae/oe/ue) \u0026 ß\n• Optimiertes Relevanz-Ranking, Clear-Button (X) \u0026 Zurück-Taste zum Leeren der Suche\n• Kein Scroll-Sprung mehr beim Favorisieren in Suchergebnissen"
+    "versionCode": 25,
+    "versionName": "2.2e",
+    "changelog": "• Bugfix: Filme über Kategorien starten jetzt zuverlässig (korrekte Dateiendung statt Standardwert .mp4)\n• HLS-Unterstützung (.m3u8) für Live-TV-Streams ergänzt\n• Automatische Erkennung des Live-Stream-Formats (TS / M3U8) beim Profil-Setup sowie automatischer Format-Fallback im Player"
 }
