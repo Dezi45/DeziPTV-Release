@@ -1,5 +1,5 @@
 {
-    "versionCode": 25,
-    "versionName": "2.2e",
-    "changelog": "• Bugfix: Filme über Kategorien starten jetzt zuverlässig (korrekte Dateiendung statt Standardwert .mp4)\n• HLS-Unterstützung (.m3u8) für Live-TV-Streams ergänzt\n• Automatische Erkennung des Live-Stream-Formats (TS / M3U8) beim Profil-Setup sowie automatischer Format-Fallback im Player"
+    "versionCode": 26,
+    "versionName": "2.3",
+    "changelog": "• Neues Bildformat-Menü im Player (Original, Vollbild, 16:9, 21:9, 4:3, Zoom) – dauerhaft gespeichert und ohne überlagerndes Popup\n• Verbesserter Vollbildmodus für Android-Autoradios (Ultra-Wide-Support & zuverlässige Bildschirm-Anpassung)\n• Fix: Schwarzer Navigationsbalken im Hauptmenü und in den Übersichten entfernt"
 }
